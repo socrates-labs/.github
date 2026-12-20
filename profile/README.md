@@ -1,5 +1,6 @@
 # Socrates Labs :fire:
 
-Socrates Labs is building knowledge sharing infrastructure for frontier tech ecosystems - to accelerate innovation while acting as a force multiplier for nimble teams to engineer and orchestrate complex AI systems with ease.
+Socrates Labs drives AI diffusion by building domain-specific harnesses and multi-player platforms - designed for unified context, trusted governance, and model-agnostic systems.
+Our applied AI research team powers the frontier by curating data sets and reinforcement learning (RL) environments.
 
-We believe in decentralized and sovereign networks and are building towards a more equitable innovation landscape.
+We believe that open protocols, sovereign AI, and permissionless access to technology builds towards a more equitable future.
